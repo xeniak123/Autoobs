@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autoobsidian",
+  "version": "${version}",
+  "name": "AutoObsidian",
+  "description": "Klient-only bot do automatycznego kopania obsydianu z ram portali Nethera (anarchia.gg).",
+  "authors": ["AutoObsidian"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.autoobsidian.AutoObsidianClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
